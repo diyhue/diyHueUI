@@ -80,7 +80,9 @@ const Device = ({ HOST_IP, api_key, id, device }) => {
 
   const deleteAlert = () => {
     confirmAlert({
-      title: "Delete device " + device["name"],
+      title:
+        (device["type"] === "ZLLOnOffPlugInUnit" ? "Delete plug " : "Delete device ") +
+        device["name"],
       message: "Are you sure to do this?",
       buttons: [
         {
@@ -95,8 +97,15 @@ const Device = ({ HOST_IP, api_key, id, device }) => {
   };
 
   const deleteDevice = () => {
+    // Sockets are lights in the bridge; they arrive on this page with a
+    // "plug-" prefix, so they have to be deleted as a light. Sensors keep
+    // their own id.
+    const isPlug = device["type"] === "ZLLOnOffPlugInUnit";
+    const url = isPlug
+      ? `${HOST_IP}/api/${api_key}/lights/${String(id).replace("plug-", "")}`
+      : `${HOST_IP}/api/${api_key}/sensors/${id}`;
     axios
-      .delete(`${HOST_IP}/api/${api_key}/sensors/${id}`)
+      .delete(url)
       .then((fetchedData) => {
         //console.log(fetchedData.data);
         toast.success("Device successfully deleted");

@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { FaHome, FaLightbulb, FaLink, FaCog, FaSignOutAlt, FaInfoCircle, FaExclamationTriangle, FaUser } from "react-icons/fa";
+import { FaHome, FaTv, FaLightbulb, FaLink, FaCog, FaSignOutAlt, FaInfoCircle, FaExclamationTriangle, FaUser } from "react-icons/fa";
 import { SiHomeassistant } from "react-icons/si";
 import { MdSettingsRemote } from "react-icons/md";
 import { IoExtensionPuzzle } from "react-icons/io5";
@@ -32,6 +32,7 @@ const SidebarSection = ({ showSidebar, setShowSidebar, isMobile }) => {
 
   const menuItems = [
     { label: "Groups", icon: FaHome, link: "#" },
+    { label: "Entertainment", icon: FaTv, link: "#entertainment" },
     { label: "Lights", icon: FaLightbulb, link: "#lights" },
     { label: "Devices", icon: MdSettingsRemote, link: "#devices" },
     {

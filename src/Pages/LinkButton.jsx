@@ -21,7 +21,7 @@ export default function LinkButton({ HOST_IP, API_KEY }) {
   const [configTimezone, setConfigTimezone] = useState("");
   const [BridgeId, setBridgeId] = useState("");
   const clientTimezone = dayjs.tz.guess();
-  
+
   useEffect(() => {
     axios
       .get(`${HOST_IP}/api/${API_KEY}/config`)

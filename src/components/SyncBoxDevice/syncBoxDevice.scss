@@ -1,0 +1,84 @@
+.syncBoxDevice {
+  .syncboxState {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #aaa;
+
+    &.active {
+      color: #10262a;
+      background: #3ad5d4;
+    }
+  }
+
+  .boxControl {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #ddd;
+
+    input[type="range"] {
+      flex: 1;
+      accent-color: #3ad5d4;
+    }
+
+    a {
+      color: #8fe8e7;
+      text-decoration: underline;
+    }
+
+    select {
+      background: rgba(255, 255, 255, 0.06);
+      color: #ddd;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 6px;
+      padding: 3px 6px;
+    }
+  }
+
+  .hdmiInputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #ddd;
+
+    button {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.06);
+      color: #ddd;
+      cursor: pointer;
+
+      &.active {
+        background: #3ad5d4;
+        border-color: #3ad5d4;
+        color: #10262a;
+        font-weight: bold;
+      }
+    }
+  }
+
+  .backgroundLighting {
+    margin-top: 8px;
+
+    .flipSwitch {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+
+      p {
+        margin: 0;
+        font-size: 13px;
+        color: #ddd;
+      }
+    }
+  }
+}

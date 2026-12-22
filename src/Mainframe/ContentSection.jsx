@@ -12,7 +12,7 @@ const ContentSection = ({ HOST_IP, API_KEY }) => {
   return (
     <div className="content">
       <Toaster position="top-right" />
-      <Suspense fallback={loading}>
+      <Suspense fallback={loading()}>
         <HashRouter>
           <Routes>
             {routes.map((route, idx) => {

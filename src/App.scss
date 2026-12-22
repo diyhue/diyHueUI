@@ -1,0 +1,14 @@
+.bridgeAuthError {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+
+  .bridgeAuthErrorCard {
+    width: min(100%, 560px);
+    min-width: 0;
+  }
+}

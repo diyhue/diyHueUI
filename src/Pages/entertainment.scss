@@ -1,0 +1,87 @@
+.entertainmentEmpty {
+  color: #bbb;
+  padding: 20px;
+}
+
+.entertainmentWarning {
+  color: red;
+  padding: 0 0 20px 0;
+  font-size: 0.9rem;
+}
+
+.entertainmentCard {
+  width: 380px;
+  min-width: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  .row1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .icon {
+      font-size: 26px;
+      display: flex;
+    }
+
+    .text {
+      flex: 1;
+      font-size: 18px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+
+  .streamStatus {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #888;
+    }
+
+    &.active {
+      color: #8fe8e7;
+
+      .dot {
+        background: #3ad5d4;
+        box-shadow: 0 0 8px #3ad5d4;
+      }
+    }
+
+    &.inactive {
+      color: #aaa;
+    }
+  }
+
+  .details {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    color: #ccc;
+
+    li {
+      list-style: disc;
+      margin: 2px 0;
+    }
+  }
+
+  .actions {
+    display: flex;
+    justify-content: center;
+    padding-top: 6px;
+
+    .btn-block {
+      width: 100%;
+    }
+  }
+}

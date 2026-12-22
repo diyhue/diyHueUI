@@ -3,6 +3,7 @@ import React from "react";
 const Testpage = React.lazy(() => import("./Pages/Testpage"));
 
 const Groups = React.lazy(() => import("./Pages/Groups"));
+const Entertainment = React.lazy(() => import("./Pages/Entertainment"));
 const Lights = React.lazy(() => import("./Pages/Lights"));
 const LinkButton = React.lazy(() => import("./Pages/LinkButton"));
 const HA = React.lazy(() => import("./Pages/HA"));
@@ -23,6 +24,7 @@ const routes = [
   { path: "/testpage", exact: true, name: "Testpage", component: Testpage },
   { path: "/", exact: true, name: "Groups", component: Groups },
   { path: "/groups", exact: true, name: "Groups", component: Groups },
+  { path: "/entertainment", exact: true, name: "Entertainment", component: Entertainment },
   { path: "/lights", exact: true, name: "Lights", component: Lights },
   { path: "/linkbutton", exact: true, name: "LinkButton", component: LinkButton },
   { path: "/ha", exact: true, name: "HA", component: HA },

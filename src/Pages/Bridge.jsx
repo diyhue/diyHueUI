@@ -573,7 +573,7 @@ const Bridge = ({ HOST_IP, API_KEY }) => {
               <label>OS: {DebugInfo["sysname"]}</label>
               <label>{DebugInfo["sysname"]} version: {DebugInfo["os_version"]}</label>
               <label>{DebugInfo["sysname"]} release: {DebugInfo["os_release"]}</label>
-              <label>Hardware: %Hardware%</label>
+              <label>Hardware: {DebugInfo["hardware"] || "unknown"}</label>
             </div>
           </PageContent>
         </GlassContainer>

@@ -5,6 +5,7 @@ import { toast } from "react-hot-toast";
 
 import CardGrid from "../components/CardGrid/CardGrid";
 import Device from "../components/Device/Device";
+import SyncBoxDevice from "../components/SyncBoxDevice/SyncBoxDevice";
 
 const Devices = ({ HOST_IP, API_KEY }) => {
   const [devices, setDevices] = useState({});
@@ -41,6 +42,7 @@ const Devices = ({ HOST_IP, API_KEY }) => {
     <div className="content">
       <div className="inner">
         <CardGrid>
+          <SyncBoxDevice HOST_IP={HOST_IP} />
           {Object.entries(devices).map(
             ([id, device]) =>
               device["protocol"] !== "none" && (
